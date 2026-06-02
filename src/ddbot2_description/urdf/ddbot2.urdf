@@ -1,0 +1,223 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="ddbot2">
+
+        <link name="base_footprint"/>
+
+    <joint name="base_footprint_joint" type="fixed">
+        <parent link="base_footprint"/>
+        <child link="base_link-v5"/>
+        <origin xyz="0 0 0.0375" rpy="0 0 0"/> 
+    </joint>
+    
+        <link name="base_link-v5">
+        <inertial>
+            <origin xyz="-0.00016458257292429002 -2.4723235513129756e-17 0.012445050595512265" rpy="0.0 0.0 0.0" />
+            <mass value="5.0" />
+            <inertia ixx="0.02" iyy="0.2" izz="0.2" ixy="0.0" iyz="0.0" ixz="0.0" />
+        </inertial>
+        <visual name="base_link-v5_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="package://ddbot2_description/meshes/base_link-v5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="base_link-v5_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="package://ddbot2_description/meshes/base_link-v5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <link name="backleftwheel-v1">
+        <inertial>
+            <origin xyz="8.01225752411483e-14 -4.440892098500626e-18 -0.013499999999999996" rpy="0.0 -0.0 0.0" />
+            <mass value="0.10295055317164936" />
+            <inertia ixx="4.498100776644827e-05" iyy="4.498100771551121e-05" izz="7.747512672583406e-05" ixy="-1.3552527156068805e-20" iyz="-1.3552527156068805e-20" ixz="2.710505431213761e-20" />
+        </inertial>
+        <visual name="backleftwheel-v1_visual">
+            <origin xyz="0.0 0.0 -0.026999999999999993" rpy="1.5707963267948966 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://ddbot2_description/meshes/backleftwheel-v1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision>
+            <origin xyz="0.0 0.0 -0.0135" rpy="1.570796 0 0" />
+            <geometry>
+                <cylinder radius="0.0375" length="0.027"/>
+            </geometry>
+        </collision>
+    </link>
+
+    <link name="frontleftwheel-v1">
+        <inertial>
+            <origin xyz="8.01225752411483e-14 -4.440892098500626e-18 -0.013499999999999996" rpy="0.0 -0.0 0.0" />
+            <mass value="0.10295055317164936" />
+            <inertia ixx="4.498100776644827e-05" iyy="4.49810077155111e-05" izz="7.747512672583401e-05" ixy="6.776263578034403e-21" iyz="-1.3552527156068805e-20" ixz="0.0" />
+        </inertial>
+        <visual name="frontleftwheel-v1_visual">
+            <origin xyz="0.0 0.0 -0.026999999999999993" rpy="1.5707963267948966 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://ddbot2_description/meshes/frontleftwheel-v1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision>
+            <origin xyz="0.0 0.0 -0.0135" rpy="1.570796 0 0" />
+            <geometry>
+                <cylinder radius="0.0375" length="0.027"/>
+            </geometry>
+        </collision>
+    </link>
+    <link name="backrightwheel-v1">
+        <inertial>
+            <origin xyz="-7.905676113750815e-14 -4.440892098500626e-18 0.013499999999999996" rpy="0.0 -0.0 0.0" />
+            <mass value="0.10295055317164936" />
+            <inertia ixx="4.498100776644827e-05" iyy="4.4981007715511154e-05" izz="7.747512672583401e-05" ixy="-6.776263578034403e-21" iyz="1.3552527156068805e-20" ixz="2.574980159653073e-18" />
+        </inertial>
+        <visual name="backrightwheel-v1_visual">
+            <origin xyz="2.113864638886298e-15 0.0 0.026999999999999993" rpy="-1.5707963267948966 -7.809031199457195e-14 3.141592653589793" />
+            <geometry>
+                <mesh filename="package://ddbot2_description/meshes/backrightwheel-v1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision>
+            <origin xyz="0.0 0.0 0.0135" rpy="1.570796 0 0" />
+            <geometry>
+                <cylinder radius="0.0375" length="0.027"/>
+            </geometry>
+        </collision>
+    </link>
+    <link name="frontrightwheel-v1">
+        <inertial>
+            <origin xyz="-8.034461984607334e-14 -4.440892098500626e-18 0.013499999999999934" rpy="0.0 -0.0 0.0" />
+            <mass value="0.10295055317164936" />
+            <inertia ixx="4.498100776644827e-05" iyy="4.498100771551121e-05" izz="7.747512672583401e-05" ixy="0.0" iyz="2.710505431213761e-20" ixz="-5.421010862427522e-19" />
+        </inertial>
+        <visual name="frontrightwheel-v1_visual">
+            <origin xyz="-4.440892098500626e-16 0.0 0.026999999999999923" rpy="-1.5707963267948966 1.6278645098566367e-14 3.141592653589793" />
+            <geometry>
+                <mesh filename="package://ddbot2_description/meshes/frontrightwheel-v1.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision>
+            <origin xyz="0.0 0.0 0.0135" rpy="1.570796 0 0" />
+            <geometry>
+                <cylinder radius="0.0375" length="0.027"/>
+            </geometry>
+        </collision>
+    </link>
+    <link name="base_scan-v2">
+        <inertial>
+            <origin xyz="5.169663482251811e-18 5.169663482251811e-18 0.03571428571428572" rpy="0.0 -0.0 0.0" />
+            <mass value="0.14844025288211773" />
+            <inertia ixx="6.464598257957207e-05" iyy="6.464598257957131e-05" izz="2.7302403655103382e-05" ixy="1.5347723092418168e-20" iyz="1.2058925286899987e-20" ixz="2.740664837931815e-20" />
+        </inertial>
+        <visual name="base_scan-v2_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://ddbot2_description/meshes/base_scan-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision name="base_scan-v2_collision">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 -0.0 0.0" />
+            <geometry>
+                <mesh filename="package://ddbot2_description/meshes/base_scan-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </collision>
+    </link>
+    <joint name="base_link-v5_Revolute-1" type="continuous">
+        <origin xyz="-0.045 0.065 0.0125" rpy="-1.5707963267948966 -0.0 0.0" />
+        <parent link="base_link-v5" />
+        <child link="backleftwheel-v1" />
+        <axis xyz="0.0 0.0 1.0" />
+    </joint>
+    <joint name="base_link-v5_Revolute-2" type="continuous">
+        <origin xyz="0.045 0.065 0.0125" rpy="-1.5707963267948966 -0.0 0.0" />
+        <parent link="base_link-v5" />
+        <child link="frontleftwheel-v1" />
+        <axis xyz="0.0 0.0 1.0" />
+    </joint>
+    <joint name="base_link-v5_Revolute-3" type="continuous">
+        <origin xyz="-0.045 -0.065 0.0125" rpy="-1.5707963267948966 -0.0 0.0" />
+        <parent link="base_link-v5" />
+        <child link="backrightwheel-v1" />
+        <axis xyz="0.0 0.0 1.0" />
+    </joint>
+    <joint name="base_link-v5_Revolute-4" type="continuous">
+        <origin xyz="0.045 -0.065 0.0125" rpy="-1.5707963267948966 -0.0 0.0" />
+        <parent link="base_link-v5" />
+        <child link="frontrightwheel-v1" />
+        <axis xyz="0.0 0.0 1.0" />
+    </joint>
+    <joint name="base_link-v5_Rigid-5" type="fixed">
+        <origin xyz="0.0 0.0 0.0225" rpy="0.0 -0.0 0.0" />
+        <parent link="base_link-v5" />
+        <child link="base_scan-v2" />
+    </joint>
+    <gazebo>
+        <plugin name="diff_drive" filename="libgazebo_ros_diff_drive.so">
+            <ros>
+                <remapping>odom:=odom</remapping>
+            </ros>
+            
+            <left_joint>base_link-v5_Revolute-1</left_joint>
+            <right_joint>base_link-v5_Revolute-3</right_joint>
+
+            <wheel_separation>0.13</wheel_separation>
+            <wheel_diameter>0.075</wheel_diameter>
+
+            <publish_odom>true</publish_odom>
+            <publish_odom_tf>true</publish_odom_tf>
+            <publish_wheel_tf>true</publish_wheel_tf>
+
+            <odometry_frame>odom</odometry_frame>
+            <robot_base_frame>base_footprint</robot_base_frame>
+        </plugin>
+    </gazebo>
+    <gazebo reference="base_scan-v2">
+        <sensor name="lidar" type="ray">
+            <always_on>true</always_on>
+            <visualize>true</visualize>
+            <update_rate>10</update_rate>
+            <ray>
+                <scan>
+                    <horizontal>
+                        <samples>360</samples>
+                        <min_angle>-3.14159</min_angle>
+                        <max_angle>3.14159</max_angle>
+                    </horizontal>
+                </scan>
+                <range>
+                    <min>0.15</min>
+                    <max>3.5</max>
+                </range>
+            </ray>
+            <plugin name="gazebo_ros_ray_sensor" filename="libgazebo_ros_ray_sensor.so">
+                <ros>
+                    <remapping>~/out:=scan</remapping>
+                </ros>
+                <output_type>sensor_msgs/LaserScan</output_type>
+                <frame_name>base_scan-v2</frame_name>
+            </plugin>
+        </sensor>
+    </gazebo>
+    <gazebo reference="backleftwheel-v1">
+        <mu1>0.2</mu1><mu2>0.2</mu2>
+        <kp>1000000.0</kp><kd>100.0</kd>
+        <minDepth>0.001</minDepth>
+    </gazebo>
+    <gazebo reference="frontleftwheel-v1">
+        <mu1>0.8</mu1><mu2>0.8</mu2>
+        <kp>1000000.0</kp><kd>100.0</kd>
+        <minDepth>0.001</minDepth>
+    </gazebo>
+    <gazebo reference="backrightwheel-v1">
+        <mu1>0.2</mu1><mu2>0.2</mu2>
+        <kp>1000000.0</kp><kd>100.0</kd>
+        <minDepth>0.001</minDepth>
+    </gazebo>
+    <gazebo reference="frontrightwheel-v1">
+        <mu1>0.8</mu1><mu2>0.8</mu2>
+        <kp>1000000.0</kp><kd>100.0</kd>
+        <minDepth>0.001</minDepth>
+    </gazebo>
+</robot>
