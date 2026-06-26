@@ -1,0 +1,57 @@
+-- The C compiler identification is GNU 9.4.0
+-- The CXX compiler identification is GNU 9.4.0
+-- Check for working C compiler: /usr/bin/cc
+-- Check for working C compiler: /usr/bin/cc -- works
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Check for working CXX compiler: /usr/bin/c++
+-- Check for working CXX compiler: /usr/bin/c++ -- works
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+-- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+-- Using PYTHON_EXECUTABLE: /usr/bin/python3
+-- Override CMake install command with custom implementation using symlinks instead of copying resources
+-- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/hari/robot_ws/build/ddbot2_description
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/launch/rsp.launch.py
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/launch/simulation.launch.py
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/urdf/ddbot2.urdf
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/meshes/backleftwheel-v1.stl
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/meshes/backrightwheel-v1.stl
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/meshes/base_link-v5.stl
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/meshes/base_scan-v2.stl
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/meshes/frontleftwheel-v1.stl
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/meshes/frontrightwheel-v1.stl
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/worlds/ddbot.world
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/lib/ddbot2_description/target_follower.py
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/lib/ddbot2_description/obstacle_mover.py
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/lib/ddbot2_description/obstacle_avoidance.py
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/lib/ddbot2_description/obstacle_avoidance_follower.py
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ament_index/resource_index/package_run_dependencies/ddbot2_description
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ament_index/resource_index/parent_prefix_path/ddbot2_description
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/environment/path.sh
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/environment/path.dsv
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/local_setup.bash
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/local_setup.sh
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/local_setup.zsh
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/local_setup.dsv
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/package.dsv
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ament_index/resource_index/packages/ddbot2_description
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/cmake/ddbot2_descriptionConfig.cmake
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/cmake/ddbot2_descriptionConfig-version.cmake
+-- Symlinking: /home/hari/robot_ws/install/ddbot2_description/share/ddbot2_description/package.xml

@@ -1,0 +1,1 @@
+/home/hari/robot_ws/build/ddbot2_description/ament_cmake_core/ddbot2_descriptionConfig-version.cmake

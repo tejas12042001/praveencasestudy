@@ -1,0 +1,61 @@
+[0.028s] Invoking command in '/home/hari/robot_ws/build/ddbot_description': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/hari/robot_ws/src/ddbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hari/robot_ws/install/ddbot_description
+[0.178s] -- The C compiler identification is GNU 9.4.0
+[0.317s] -- The CXX compiler identification is GNU 9.4.0
+[0.328s] -- Check for working C compiler: /usr/bin/cc
+[0.425s] -- Check for working C compiler: /usr/bin/cc -- works
+[0.427s] -- Detecting C compiler ABI info
+[0.520s] -- Detecting C compiler ABI info - done
+[0.535s] -- Detecting C compile features
+[0.536s] -- Detecting C compile features - done
+[0.540s] -- Check for working CXX compiler: /usr/bin/c++
+[0.650s] -- Check for working CXX compiler: /usr/bin/c++ -- works
+[0.651s] -- Detecting CXX compiler ABI info
+[0.759s] -- Detecting CXX compiler ABI info - done
+[0.776s] -- Detecting CXX compile features
+[0.777s] -- Detecting CXX compile features - done
+[0.781s] -- Found ament_cmake: 0.9.12 (/opt/ros/foxy/share/ament_cmake/cmake)
+[0.819s] -- Found PythonInterp: /usr/bin/python3 (found suitable version "3.8.10", minimum required is "3") 
+[0.819s] -- Using PYTHON_EXECUTABLE: /usr/bin/python3
+[1.066s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[1.102s] -- Found ament_lint_auto: 0.9.8 (/opt/ros/foxy/share/ament_lint_auto/cmake)
+[1.218s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.219s] -- Added test 'lint_cmake' to check CMake code style
+[1.220s] -- Added test 'pep257' to check Python code against some of the style conventions in PEP 257
+[1.222s] -- Added test 'xmllint' to check XML markup files
+[1.226s] -- Configuring done
+[1.228s] -- Generating done
+[1.230s] -- Build files have been written to: /home/hari/robot_ws/build/ddbot_description
+[1.234s] Invoked command in '/home/hari/robot_ws/build/ddbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/hari/robot_ws/src/ddbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hari/robot_ws/install/ddbot_description
+[1.237s] Invoking command in '/home/hari/robot_ws/build/ddbot_description': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/hari/robot_ws/build/ddbot_description -- -j12 -l12
+[1.291s] Invoked command in '/home/hari/robot_ws/build/ddbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/hari/robot_ws/build/ddbot_description -- -j12 -l12
+[1.308s] Invoking command in '/home/hari/robot_ws/build/ddbot_description': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/hari/robot_ws/build/ddbot_description
+[1.321s] -- Install configuration: ""
+[1.322s] -- Execute custom install script
+[1.323s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/launch/rsp.launch.py
+[1.335s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/launch/simulation.launch.py
+[1.347s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/urdf/ddbot.urdf
+[1.361s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/meshes/base_link-v5.stl
+[1.373s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/meshes/base_scan-v2.stl
+[1.384s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/meshes/castorwheel-v3.stl
+[1.397s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/meshes/leftwheel-v8.stl
+[1.409s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/meshes/rightwheel-v5.stl
+[1.424s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/worlds/ddbot.world
+[1.436s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/lib/ddbot_description/obstacle_mover.py
+[1.449s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/lib/ddbot_description/obstacle_tracker.py
+[1.460s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/lib/ddbot_description/target_follower.py
+[1.472s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ament_index/resource_index/package_run_dependencies/ddbot_description
+[1.484s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ament_index/resource_index/parent_prefix_path/ddbot_description
+[1.497s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/environment/ament_prefix_path.sh
+[1.509s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/environment/ament_prefix_path.dsv
+[1.522s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/environment/path.sh
+[1.534s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/environment/path.dsv
+[1.546s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/local_setup.bash
+[1.558s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/local_setup.sh
+[1.570s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/local_setup.zsh
+[1.581s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/local_setup.dsv
+[1.595s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/package.dsv
+[1.607s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ament_index/resource_index/packages/ddbot_description
+[1.619s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/cmake/ddbot_descriptionConfig.cmake
+[1.632s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/cmake/ddbot_descriptionConfig-version.cmake
+[1.644s] -- Symlinking: /home/hari/robot_ws/install/ddbot_description/share/ddbot_description/package.xml
+[1.659s] Invoked command in '/home/hari/robot_ws/build/ddbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/hari/robot_ws/build/ddbot_description

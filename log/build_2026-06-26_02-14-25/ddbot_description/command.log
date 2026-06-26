@@ -1,0 +1,6 @@
+Invoking command in '/home/hari/robot_ws/build/ddbot_description': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/hari/robot_ws/src/ddbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hari/robot_ws/install/ddbot_description
+Invoked command in '/home/hari/robot_ws/build/ddbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake /home/hari/robot_ws/src/ddbot_description -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/hari/robot_ws/install/ddbot_description
+Invoking command in '/home/hari/robot_ws/build/ddbot_description': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/hari/robot_ws/build/ddbot_description -- -j12 -l12
+Invoked command in '/home/hari/robot_ws/build/ddbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --build /home/hari/robot_ws/build/ddbot_description -- -j12 -l12
+Invoking command in '/home/hari/robot_ws/build/ddbot_description': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/hari/robot_ws/build/ddbot_description
+Invoked command in '/home/hari/robot_ws/build/ddbot_description' returned '0': CMAKE_PREFIX_PATH=/opt/ros/foxy /usr/bin/cmake --install /home/hari/robot_ws/build/ddbot_description

@@ -1,0 +1,201 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="ddbot">
+
+    <!-- 1. BASE FOOTPRINT: Standard ROS anchor to keep the robot on the ground grid -->
+    <link name="base_footprint"/>
+
+    <joint name="base_footprint_joint" type="fixed">
+        <parent link="base_footprint"/>
+        <child link="base_link-v5"/>
+        <origin xyz="0 0 0.0375" rpy="0 0 0"/> 
+    </joint>
+
+    <!-- 2. BASE LINK (Using your exact high-precision mass and inertia) -->
+    <link name="base_link-v5">
+        <inertial>
+            <origin xyz="-0.0001615227831420759 -1.525567653233442e-17 0.012058461576976898" rpy="0.0 0.0 0.0" />
+            <mass value="2.3399596188950516" />
+            <inertia ixx="0.0013554895318633794" iyy="0.004417000498238487" izz="0.005494698433211426" ixy="-2.850047377034274e-18" iyz="2.8349439444687647e-19" ixz="3.89112104495418e-05" />
+        </inertial>
+        <visual name="base_link-v5_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <mesh filename="package://ddbot_description/meshes/base_link-v5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <!-- STABILITY FIX: Simple box collision prevents falling through floor -->
+        <collision name="base_link-v5_collision">
+            <origin xyz="0.0 0.0 0.01" rpy="0.0 0.0 0.0" />
+            <geometry>
+                <box size="0.15 0.1 0.02" />
+            </geometry>
+        </collision>
+    </link>
+
+    <!-- 3. RIGHT WHEEL -->
+    <link name="rightwheel-v5">
+        <inertial>
+            <origin xyz="0 0 -0.0075" rpy="0.0 -0.0 0.0" />
+            <mass value="0.05715320086578089" />
+            <inertia ixx="2.256e-05" iyy="2.256e-05" izz="4.298e-05" ixy="0" iyz="0" ixz="0" />
+        </inertial>
+        <visual name="rightwheel-v5_visual">
+            <origin xyz="0.0 0.0 -0.015" rpy="1.570796 0 0" />
+            <geometry>
+                <mesh filename="package://ddbot_description/meshes/rightwheel-v5.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision>
+            <origin xyz="0.0 0.0 -0.015" rpy="1.570796 0 0" />
+            <geometry>
+                <cylinder radius="0.0375" length="0.015"/>
+            </geometry>
+        </collision>
+    </link>
+
+    <!-- 4. LEFT WHEEL -->
+    <link name="leftwheel-v8">
+        <inertial>
+            <origin xyz="0 0 0.0075" rpy="0.0 -0.0 0.0" />
+            <mass value="0.05715320086578089" />
+            <inertia ixx="2.256e-05" iyy="2.256e-05" izz="4.298e-05" ixy="0" iyz="0" ixz="0" />
+        </inertial>
+        <visual name="leftwheel-v8_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="1.570796 0 0" />
+            <geometry>
+                <mesh filename="package://ddbot_description/meshes/leftwheel-v8.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision>
+            <origin xyz="0.0 0.0 0.0075" rpy="1.570796 0 0" />
+            <geometry>
+                <cylinder radius="0.0375" length="0.015"/>
+            </geometry>
+        </collision>
+    </link>
+
+    <!-- 5. CASTOR WHEEL -->
+    <link name="castorwheel-v3">
+        <inertial>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <mass value="0.0039" />
+            <inertia ixx="1.49e-07" iyy="1.49e-07" izz="1.49e-07" ixy="0" iyz="0" ixz="0" />
+        </inertial>
+        <visual name="castorwheel-v3_visual">
+            <origin xyz="0.0 0.0 0.0" rpy="3.14159 0 0" />
+            <geometry>
+                <mesh filename="package://ddbot_description/meshes/castorwheel-v3.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision>
+            <geometry>
+                <sphere radius="0.00975" />
+            </geometry>
+        </collision>
+    </link>
+
+    <!-- 6. BASE SCAN (LiDAR) -->
+    <link name="base_scan-v2">
+        <inertial>
+            <origin xyz="0 0 0.035" rpy="0 0 0" />
+            <mass value="0.148" />
+            <inertia ixx="6.46e-05" iyy="6.46e-05" izz="2.73e-05" ixy="0" iyz="0" ixz="0" />
+        </inertial>
+        <visual>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <mesh filename="package://ddbot_description/meshes/base_scan-v2.stl" scale="0.001 0.001 0.001" />
+            </geometry>
+        </visual>
+        <collision>
+            <origin xyz="0 0 0" rpy="0 0 0" />
+            <geometry>
+                <cylinder radius="0.03" length="0.02" />
+            </geometry>
+        </collision>
+    </link>
+
+    <!-- 7. JOINTS -->
+    
+    
+    <joint name="rightwheel_joint" type="continuous">
+        <origin xyz="-0.0275 0.055 0.0125" rpy="-1.570796 0 0" />
+        <parent link="base_link-v5" />
+        <child link="rightwheel-v5" />
+        <axis xyz="0 0 1" />
+    </joint>
+
+    <joint name="leftwheel_joint" type="continuous">
+        <origin xyz="-0.0275 -0.055 0.0125" rpy="-1.570796 0 0" />
+        <parent link="base_link-v5" />
+        <child link="leftwheel-v8" />
+        <axis xyz="0 0 1" />
+    </joint>
+
+    <joint name="caster_joint" type="fixed">
+        <origin xyz="0.0375 0.0 -0.01525" rpy="3.14159 0 0" />
+        <parent link="base_link-v5" />
+        <child link="castorwheel-v3" />
+    </joint>
+
+    <joint name="laser_joint" type="fixed">
+        <origin xyz="0.0 0.0 0.025" rpy="0 0 0" />
+        <parent link="base_link-v5" />
+        <child link="base_scan-v2" />
+    </joint>
+
+    <!-- 8. GAZEBO PHYSICS & PLUGINS -->
+    <gazebo reference="rightwheel-v5"><mu1>1.0</mu1><mu2>1.0</mu2><kp>1000000.0</kp><kd>10.0</kd></gazebo>
+    <gazebo reference="leftwheel-v8"><mu1>1.0</mu1><mu2>1.0</mu2><kp>1000000.0</kp><kd>10.0</kd></gazebo>
+    <gazebo reference="castorwheel-v3"><mu1>0.0001</mu1><mu2>0.0001</mu2><kp>1000000.0</kp><kd>10.0</kd></gazebo>
+
+    <gazebo>
+        <plugin name="diff_drive" filename="libgazebo_ros_diff_drive.so">
+            <ros><remapping>odom:=odom</remapping></ros>
+            <left_joint>leftwheel_joint</left_joint>
+            <right_joint>rightwheel_joint</right_joint>
+            <wheel_separation>0.11</wheel_separation>
+            <wheel_diameter>0.075</wheel_diameter>
+            <publish_odom>true</publish_odom>
+            <publish_odom_tf>true</publish_odom_tf>
+            <publish_wheel_tf>true</publish_wheel_tf>
+            <odometry_frame>odom</odometry_frame>
+            <robot_base_frame>base_footprint</robot_base_frame>
+        </plugin>
+    </gazebo>
+
+    <gazebo reference="base_scan-v2">
+        <sensor name="lidar" type="ray">
+            <always_on>true</always_on>
+            <visualize>true</visualize>
+            <update_rate>10</update_rate>
+            <ray>
+                <scan>
+                    <horizontal>
+                        <samples>360</samples>
+                        <resolution>1.0</resolution>
+                        <min_angle>0.0</min_angle>
+                        <max_angle>6.28</max_angle>
+                    </horizontal>
+                </scan>
+                <range>
+                    <min>0.12</min>
+                    <max>3.5</max>
+                    <resolution>0.015</resolution>
+                </range>
+                <noise>
+                    <type>gaussian</type>
+                    <mean>0.0</mean>
+                    <stddev>0.01</stddev>
+                </noise>
+            </ray>
+            <plugin name="scan" filename="libgazebo_ros_ray_sensor.so">
+                <ros>
+                    <remapping>~/out:=scan</remapping>
+                </ros>
+                <output_type>sensor_msgs/LaserScan</output_type>
+                <frame_name>base_scan-v2</frame_name>
+            </plugin>
+        </sensor>
+    </gazebo>
+</robot>

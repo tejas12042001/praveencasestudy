@@ -1,0 +1,4 @@
+Invoking command in '/home/hari/robot_ws/build/aws_robomaker_small_warehouse_world': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/hari/robot_ws/build/aws_robomaker_small_warehouse_world -- -j12 -l12
+Invoked command in '/home/hari/robot_ws/build/aws_robomaker_small_warehouse_world' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --build /home/hari/robot_ws/build/aws_robomaker_small_warehouse_world -- -j12 -l12
+Invoking command in '/home/hari/robot_ws/build/aws_robomaker_small_warehouse_world': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/hari/robot_ws/build/aws_robomaker_small_warehouse_world
+Invoked command in '/home/hari/robot_ws/build/aws_robomaker_small_warehouse_world' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/foxy /usr/bin/cmake --install /home/hari/robot_ws/build/aws_robomaker_small_warehouse_world

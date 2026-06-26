@@ -1,0 +1,4 @@
+source;share/ddbot_description/local_setup.bash
+source;share/ddbot_description/local_setup.dsv
+source;share/ddbot_description/local_setup.sh
+source;share/ddbot_description/local_setup.zsh
